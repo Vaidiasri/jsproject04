@@ -1,0 +1,144 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #1e1e1e;
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+}
+
+#main {
+  width: min(95%, 800px);
+  background: #2d2d2d;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+#heading {
+  font-size: 2.5rem;
+  color: #00ff9d;
+  margin-bottom: 1.5rem;
+}
+
+#timer {
+  font-size: 1.5rem;
+  color: #ffd700;
+  margin-bottom: 1.5rem;
+}
+
+#container {
+  background: #232323;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+#text-display {
+  background: #1a1a1a;
+  color: #fff;
+  padding: 1rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  text-align: left;
+  font-size: 1.1rem;
+  min-height: 100px;
+  line-height: 1.6;
+}
+
+#text-input {
+  width: 100%;
+  min-height: 100px;
+  padding: 1rem;
+  background: #1a1a1a;
+  border: 2px solid #333;
+  border-radius: 6px;
+  color: #fff;
+  font-size: 1.1rem;
+  resize: none;
+  outline: none;
+  margin-bottom: 1rem;
+  transition: border-color 0.3s;
+}
+
+#text-input:focus {
+  border-color: #00ff9d;
+}
+
+#text-input:disabled {
+  background: #1a1a1a;
+  color: #666;
+  border-color: #333;
+}
+
+#start-button {
+  background: #00ff9d;
+  color: #000;
+  border: none;
+  padding: 0.8rem 2rem;
+  font-size: 1.1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+#start-button:hover {
+  background: #00cc7d;
+  transform: translateY(-2px);
+}
+
+#start-button:active {
+  transform: translateY(0);
+}
+
+#results {
+  background: #1a1a1a;
+  padding: 1.5rem;
+  border-radius: 6px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+  font-size: 1rem;
+}
+
+#results p {
+  background: #232323;
+  padding: 1rem;
+  border-radius: 4px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#results b {
+  color: #00ff9d;
+}
+
+@media (max-width: 600px) {
+  #main {
+    padding: 1.5rem;
+  }
+
+  #heading {
+    font-size: 2rem;
+  }
+
+  #results {
+    grid-template-columns: 1fr;
+  }
+
+  #text-display,
+  #text-input {
+    font-size: 1rem;
+    min-height: 80px;
+  }
+}
